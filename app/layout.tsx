@@ -1,10 +1,17 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google"
+import { Geist_Mono, Inter } from "next/font/google"
+import type { Metadata } from "next"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils";
 
 const inter = Inter({subsets:['latin'],variable:'--font-sans'})
+
+export const metadata: Metadata = {
+  title: "Muhiyadiin Abdirashiid | Web Developer Portfolio",
+  description:
+    "Explore Muhiyadiin Abdirashiid's web development work, skills, and recent digital projects.",
+}
 
 const fontMono = Geist_Mono({
   subsets: ["latin"],
